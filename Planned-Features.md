@@ -1,5 +1,3 @@
-Moderation:
-
 /ban <player> <reason> - Bans a player
 /tempban <player> <time> <reason> - Temportaraly bans a player
 /kick <player> <reason> - Kicks a player
@@ -11,13 +9,19 @@ Moderation:
 /clearchat - Clears chat
 /vanish - Vanish yourself
 /unban <player>
-
-Administration:
-
-/lag
-/banip <ip>
-/ip <player>
-/unbanip <ip>
-/setwarp <name> <public|private>
-/chest
-/ec
+/lag - Shows server ram, etc
+/banip <ip> - Bans an IP address
+/ip <player> - Shows a players IP
+/unbanip <ip> - Unbans an IP address
+/setwarp <name> <public|private> - Sets a warp with the option of public or private
+/chest {player} - Opens a virtual chest
+/enderchest {player} - Opens your enderchest
+/fly - Lets a player fly
+/god - Makes a player invincible
+/socialspy - Shows any private message being sent
+/commandspy - Shows any command being run by a player
+/smite - Smites a player
+/seen - Shows when a player was last online
+/info - Shows server info message
+/who - Shows staff online
+/item - Gives you a certain item
